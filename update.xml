@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-11-29T22:05:06+07:00</updatedAt>
+  <updatedAt>2026-11-29T23:06:46+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -70,21 +70,18 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.6</velopackVersion>
-      <displayVersion>1.26.17 beta 6</displayVersion>
-      <internalBuild>20261129.beta.6</internalBuild>
-      <releaseTag>v1.26.17-beta.6-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.6-Release/AutoJMS-Installer-1.26.17-beta.6.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.6-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.17-beta.7</velopackVersion>
+      <displayVersion>1.26.17 beta 7</displayVersion>
+      <internalBuild>20261129.beta.7</internalBuild>
+      <releaseTag>v1.26.17-beta.7-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.7-Release/AutoJMS-Installer-1.26.17-beta.7.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.7-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
 **ĐỒNG BỘ SHOT / LEADER**
--- Trạng thái Leader giờ đi theo đúng lease của trạm trên máy chủ: máy nào giữ lease thì máy đó là Leader và đẩy đơn sang Shot.
--- Khi máy chủ không tới được, app không còn tự coi mình là Leader; việc đồng bộ tạm dừng và tự chạy lại khi lấy lại được lease.
--- Khi máy khác đã nhận Leader, máy cũ dừng đẩy đơn ngay, tránh hai máy cùng ghi.
--- Chuẩn bị cho việc chuyển Leader do Admin thực hiện (lease chuyển theo, máy mới tự nhận).
+-- Sửa lỗi máy Leader vẫn báo &quot;Máy này không giữ quyền đồng bộ&quot; ở &quot;Tiến độ điền&quot;: máy chủ đã cấp quyền đồng bộ nhưng app đọc sai thời hạn nên tự bỏ quyền. Leader giờ giữ quyền và đẩy đơn sang Shot bình thường.
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
     </channel>
