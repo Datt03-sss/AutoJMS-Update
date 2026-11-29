@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-11-29T11:21:31+07:00</updatedAt>
+  <updatedAt>2026-11-29T22:05:06+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -70,20 +70,21 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.5</velopackVersion>
-      <displayVersion>1.26.17 beta 5</displayVersion>
-      <internalBuild>20261129.beta.5</internalBuild>
-      <releaseTag>v1.26.17-beta.5-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.5-Release/AutoJMS-Installer-1.26.17-beta.5.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.5-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.17-beta.6</velopackVersion>
+      <displayVersion>1.26.17 beta 6</displayVersion>
+      <internalBuild>20261129.beta.6</internalBuild>
+      <releaseTag>v1.26.17-beta.6-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.6-Release/AutoJMS-Installer-1.26.17-beta.6.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.6-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
-**SHOT**
--- Trước khi đẩy **đơn chưa quét phát** sang Shot, app tự lấy đủ chi tiết đơn (mã đoạn, người nhận, số điện thoại, địa chỉ, tên hàng) bằng đúng dữ liệu của thẻ **Chưa quét phát** trên báo cáo phát hàng, không cần mở báo cáo.
--- Đơn chưa lấy đủ chi tiết vẫn được đẩy với phần đã có và tự bổ sung ở lượt sau; app không tự điền giá trị thay cho dữ liệu JMS chưa trả về.
--- Khi có hơn 300 đơn, đơn phía sau vẫn được lấy chi tiết lần lượt; đơn lỗi liên tục được thử lại thưa dần, không chiếm lượt của đơn khác.
+**ĐỒNG BỘ SHOT / LEADER**
+-- Trạng thái Leader giờ đi theo đúng lease của trạm trên máy chủ: máy nào giữ lease thì máy đó là Leader và đẩy đơn sang Shot.
+-- Khi máy chủ không tới được, app không còn tự coi mình là Leader; việc đồng bộ tạm dừng và tự chạy lại khi lấy lại được lease.
+-- Khi máy khác đã nhận Leader, máy cũ dừng đẩy đơn ngay, tránh hai máy cùng ghi.
+-- Chuẩn bị cho việc chuyển Leader do Admin thực hiện (lease chuyển theo, máy mới tự nhận).
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
     </channel>
