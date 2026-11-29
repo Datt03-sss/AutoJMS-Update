@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-11-28T21:54:16+07:00</updatedAt>
+  <updatedAt>2026-11-29T11:21:31+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -70,24 +70,20 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.4</velopackVersion>
-      <displayVersion>1.26.17 beta 4</displayVersion>
-      <internalBuild>20261128.beta.4</internalBuild>
-      <releaseTag>v1.26.17-beta.4-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.4-Release/AutoJMS-Installer-1.26.17-beta.4.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.4-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.17-beta.5</velopackVersion>
+      <displayVersion>1.26.17 beta 5</displayVersion>
+      <internalBuild>20261129.beta.5</internalBuild>
+      <releaseTag>v1.26.17-beta.5-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.5-Release/AutoJMS-Installer-1.26.17-beta.5.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.5-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
 **SHOT**
--- Máy giữ đồng bộ tự đẩy danh sách đơn **chưa quét phát** từ JMS sang Shot khoảng 3 phút một lần. Máy không giữ đồng bộ chỉ báo **&quot;Máy khác giữ quyền đồng bộ&quot;** và không đẩy.
--- Thêm nút **Đẩy đơn sót** để đẩy ngay, không phải chờ lượt tự động.
--- Dòng trạng thái đồng bộ Shot luôn về một kết quả rõ ràng: **&quot;Đã đồng bộ HH:mm&quot;**, **&quot;Shot chưa có phiên nhận&quot;**, **&quot;Máy khác giữ quyền đồng bộ&quot;** hoặc lỗi kèm lý do; không còn đứng ở &quot;Đang đồng bộ&quot;.
--- Shot chưa mở phiên nhận thì app không đẩy và không dồn sang phiên cũ; Admin mở phiên trên Shot xong, lượt sau tự đẩy.
-
-**BÁO CÁO PHÁT HÀNG**
--- Sửa lỗi làm mới báo cáo phát hàng bị hỏng ngầm ở mỗi lượt.
+-- Trước khi đẩy **đơn chưa quét phát** sang Shot, app tự lấy đủ chi tiết đơn (mã đoạn, người nhận, số điện thoại, địa chỉ, tên hàng) bằng đúng dữ liệu của thẻ **Chưa quét phát** trên báo cáo phát hàng, không cần mở báo cáo.
+-- Đơn chưa lấy đủ chi tiết vẫn được đẩy với phần đã có và tự bổ sung ở lượt sau; app không tự điền giá trị thay cho dữ liệu JMS chưa trả về.
+-- Khi có hơn 300 đơn, đơn phía sau vẫn được lấy chi tiết lần lượt; đơn lỗi liên tục được thử lại thưa dần, không chiếm lượt của đơn khác.
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
     </channel>
