@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-11-29T23:06:46+07:00</updatedAt>
+  <updatedAt>2026-12-01T08:49:51+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -72,7 +72,7 @@
     <channel name="beta" enabled="true" prerelease="true">
       <velopackVersion>1.26.17-beta.7</velopackVersion>
       <displayVersion>1.26.17 beta 7</displayVersion>
-      <internalBuild>20261129.beta.7</internalBuild>
+      <internalBuild>20261201.beta.7</internalBuild>
       <releaseTag>v1.26.17-beta.7-Release</releaseTag>
       <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.7-Release/AutoJMS-Installer-1.26.17-beta.7.exe</setupUrl>
       <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.7-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
