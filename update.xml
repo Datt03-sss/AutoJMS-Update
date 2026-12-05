@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-01T08:49:51+07:00</updatedAt>
+  <updatedAt>2026-12-05T16:45:13+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -70,18 +70,33 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.7</velopackVersion>
-      <displayVersion>1.26.17 beta 7</displayVersion>
-      <internalBuild>20261201.beta.7</internalBuild>
-      <releaseTag>v1.26.17-beta.7-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.7-Release/AutoJMS-Installer-1.26.17-beta.7.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.7-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.17-beta.8</velopackVersion>
+      <displayVersion>1.26.17 beta 8</displayVersion>
+      <internalBuild>20261205.beta.8</internalBuild>
+      <releaseTag>v1.26.17-beta.8-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.8-Release/AutoJMS-Installer-1.26.17-beta.8.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.8-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
-**ĐỒNG BỘ SHOT / LEADER**
--- Sửa lỗi máy Leader vẫn báo &quot;Máy này không giữ quyền đồng bộ&quot; ở &quot;Tiến độ điền&quot;: máy chủ đã cấp quyền đồng bộ nhưng app đọc sai thời hạn nên tự bỏ quyền. Leader giờ giữ quyền và đẩy đơn sang Shot bình thường.
+**SHOT – GỌI KHÁCH**
+-- Nhân viên bấm **Gọi** trên Shot với đơn chưa có số: một máy AutoJMS đang mở phiên JMS (không cần là Leader) nhận yêu cầu ngay qua kênh realtime, tra đúng đơn đó trên JMS rồi trả số về Shot, thường trong vài giây.
+-- Mỗi lần bấm chỉ tra một đơn và xem số trên JMS tối đa một lần; đơn đã có số trong ngày thì dùng lại, không hỏi JMS nữa.
+-- App chỉ xem số điện thoại trên JMS khi mở thẻ vận đơn, in lại một đơn hoặc khi nhân viên bấm **Gọi**; không còn tự tra số hàng loạt.
+
+**SHOT – ĐỒNG BỘ VÀ ĐIỀU PHỐI**
+-- Máy Leader nhận yêu cầu **Chuyển đơn** (tự duyệt sau 10 giây) và **Điều phối thu hồi** từ Shot, thực hiện trên JMS rồi báo kết quả về Shot.
+-- Máy Leader tra hành trình vận chuyển JMS cho các đơn Shot cần xem.
+-- Đồng bộ Shot mỗi 60 giây, chỉ gửi phần đơn thay đổi; đơn đẩy sang Shot đủ chi tiết hơn và được lưu lại để không hỏi JMS lần nữa.
+-- **Tiến độ điền** (tab Sót làm sót lớn) gộp mọi phiên trong ngày và dữ liệu sót làm trên DataHub vào một bảng.
+
+**BÁO CÁO PHÁT HÀNG**
+-- Đơn mới lên báo cáo trong khoảng 30 giây.
+-- Máy phụ hiện **Last Update** theo dữ liệu mới nhất trên DataHub; mỗi lượt làm mới nhẹ hơn.
+
+**PHIÊN JMS**
+-- Khi phiên JMS hết hạn, app ngừng gửi lệnh bằng phiên cũ trong 60 giây thay vì gửi liên tục.
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
     </channel>
