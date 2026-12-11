@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-05T16:45:13+07:00</updatedAt>
+  <updatedAt>2026-12-11T15:17:29+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -70,33 +70,31 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.8</velopackVersion>
-      <displayVersion>1.26.17 beta 8</displayVersion>
-      <internalBuild>20261205.beta.8</internalBuild>
-      <releaseTag>v1.26.17-beta.8-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.8-Release/AutoJMS-Installer-1.26.17-beta.8.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.8-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.17-beta.9</velopackVersion>
+      <displayVersion>1.26.17 beta 9</displayVersion>
+      <internalBuild>20261211.beta.9</internalBuild>
+      <releaseTag>v1.26.17-beta.9-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.9-Release/AutoJMS-Installer-1.26.17-beta.9.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.9-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
-**SHOT – GỌI KHÁCH**
--- Nhân viên bấm **Gọi** trên Shot với đơn chưa có số: một máy AutoJMS đang mở phiên JMS (không cần là Leader) nhận yêu cầu ngay qua kênh realtime, tra đúng đơn đó trên JMS rồi trả số về Shot, thường trong vài giây.
--- Mỗi lần bấm chỉ tra một đơn và xem số trên JMS tối đa một lần; đơn đã có số trong ngày thì dùng lại, không hỏi JMS nữa.
--- App chỉ xem số điện thoại trên JMS khi mở thẻ vận đơn, in lại một đơn hoặc khi nhân viên bấm **Gọi**; không còn tự tra số hàng loạt.
+**SHOT – TRA ĐƠN &amp; CẦN XỬ LÝ**
+-- Quét camera hoặc nhập mã ở Trang chủ sẽ tự tra DataHub trước, thiếu thì yêu cầu AutoJMS lấy thẳng chi tiết từ JMS để mở xử lý ngay.
+-- Bổ sung từ chối lấy số điện thoại khung giờ đêm 22h - 06h theo đúng quy định JMS.
+-- Đồng bộ đơn tồn &gt;= 4 ngày đang phát hàng sang mục &quot;Cần xử lý&quot; (lọc theo ngày tồn, tự ẩn khi đã ký nhận hoặc gửi kiện đi trạm sau).
 
-**SHOT – ĐỒNG BỘ VÀ ĐIỀU PHỐI**
--- Máy Leader nhận yêu cầu **Chuyển đơn** (tự duyệt sau 10 giây) và **Điều phối thu hồi** từ Shot, thực hiện trên JMS rồi báo kết quả về Shot.
--- Máy Leader tra hành trình vận chuyển JMS cho các đơn Shot cần xem.
--- Đồng bộ Shot mỗi 60 giây, chỉ gửi phần đơn thay đổi; đơn đẩy sang Shot đủ chi tiết hơn và được lưu lại để không hỏi JMS lần nữa.
--- **Tiến độ điền** (tab Sót làm sót lớn) gộp mọi phiên trong ngày và dữ liệu sót làm trên DataHub vào một bảng.
+**GIÁM SÁT ĐƠN PHÁT**
+-- Thêm tab &quot;Giám sát đơn phát&quot; theo dõi đơn trên app từng bưu tá, lịch sử chuyển bưu tá theo thời gian và cảnh báo đơn quá hạn (mặc định 4N).
 
-**BÁO CÁO PHÁT HÀNG**
--- Đơn mới lên báo cáo trong khoảng 30 giây.
--- Máy phụ hiện **Last Update** theo dữ liệu mới nhất trên DataHub; mỗi lượt làm mới nhẹ hơn.
+**SÓT LÀM SÓT LỐN / TIẾN ĐỘ ĐIỀN**
+-- Đồng bộ realtime 2 chiều với Shot, hỗ trợ thêm/sửa/xóa đơn, import Excel và dán dữ liệu trực tiếp.
+-- Cấu hình giờ mở ca cố định (07:00, 12:00), tách ca 2 (đến &gt;10h), nút Mở khóa Nhận/Gán và bảng Tiến độ điền kiểu sheet.
 
-**PHIÊN JMS**
--- Khi phiên JMS hết hạn, app ngừng gửi lệnh bằng phiên cũ trong 60 giây thay vì gửi liên tục.
+**DASHBOARD &amp; BẢN QUYỀN**
+-- Bộ lọc nhóm &quot;Đánh dấu&quot; (Star / Theo dõi), nhóm &quot;Hoàn không người nhận&quot;, lọc nhiều điều kiện gồm ID Shop và đồng bộ danh sách panel trái theo bộ lọc.
+-- Sửa dứt điểm lỗi gõ DASH không mở được và đồng bộ token DataHub khi tái xác thực.
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
     </channel>
