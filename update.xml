@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-11T15:17:29+07:00</updatedAt>
+  <updatedAt>2026-12-13T11:49:10+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -72,7 +72,7 @@
     <channel name="beta" enabled="true" prerelease="true">
       <velopackVersion>1.26.17-beta.9</velopackVersion>
       <displayVersion>1.26.17 beta 9</displayVersion>
-      <internalBuild>20261211.beta.9</internalBuild>
+      <internalBuild>20261213.beta.9</internalBuild>
       <releaseTag>v1.26.17-beta.9-Release</releaseTag>
       <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.9-Release/AutoJMS-Installer-1.26.17-beta.9.exe</setupUrl>
       <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.9-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
@@ -80,6 +80,18 @@
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
+**ĐỒNG BỘ TRUNG TÂM (DATAHUB)**
+-- Thêm tab &quot;Cấu hình&quot; bên phải thanh menu FullStack: xem trạng thái máy chủ đồng bộ, tài khoản JMS đang phục vụ và danh sách phiên đăng nhập JMS của bưu cục.
+-- Tồn kho và hành trình đơn do máy chủ DataHub đồng bộ tập trung; các máy trong bưu cục chỉ nhận dữ liệu, giảm số lần gọi JMS.
+-- Máy đăng nhập JMS tự gửi phiên lên máy chủ; phiên hết hạn được loại ngay, máy chủ tạm dừng khi bưu cục không còn phiên hợp lệ.
+-- Chuyển quyền Leader giữa các máy gọn hơn, máy cũ tự nhả quyền.
+
+**SỐ ĐIỆN THOẠI**
+-- Tra số điện thoại ưu tiên tra thẳng theo mã đơn và lưu kết quả lên DataHub.
+
+**SHOT**
+-- Thông báo tra đơn trên Shot dễ hiểu hơn, bỏ các từ kỹ thuật.
+
 **SHOT – TRA ĐƠN &amp; CẦN XỬ LÝ**
 -- Quét camera hoặc nhập mã ở Trang chủ sẽ tự tra DataHub trước, thiếu thì yêu cầu AutoJMS lấy thẳng chi tiết từ JMS để mở xử lý ngay.
 -- Bổ sung từ chối lấy số điện thoại khung giờ đêm 22h - 06h theo đúng quy định JMS.
