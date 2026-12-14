@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-14T09:05:20+07:00</updatedAt>
+  <updatedAt>2026-12-14T11:16:09+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -81,6 +81,7 @@
       <manualOnly>true</manualOnly>
       <releaseNotes>
 **SHOT – XỬ LÝ ĐƠN**
+-- Thay tab &quot;Hành trình&quot; bằng tab &quot;Hình ảnh&quot;: hiện danh sách ảnh theo đúng thao tác quét (Thao tác | Thời gian | Xem ảnh) và trình xem vuốt ngang.
 -- Thẻ &quot;Thông tin người gửi&quot; hiện thêm địa chỉ người gửi; đơn đã có trên Shot cũng được bổ sung khi máy Leader đồng bộ.
 -- Tra đơn mới chưa có trên Shot hiện đủ địa chỉ, cân nặng, giá trị hàng, tên người gửi và mã đoạn ngay lần đầu.
 -- Tên, địa chỉ bị JMS che (***) được mở bằng tra cứu tích hợp của JMS.
