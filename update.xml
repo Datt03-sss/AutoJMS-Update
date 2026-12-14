@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-13T11:49:10+07:00</updatedAt>
+  <updatedAt>2026-12-14T09:05:20+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -70,16 +70,29 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.9</velopackVersion>
-      <displayVersion>1.26.17 beta 9</displayVersion>
-      <internalBuild>20261213.beta.9</internalBuild>
-      <releaseTag>v1.26.17-beta.9-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.9-Release/AutoJMS-Installer-1.26.17-beta.9.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.9-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.17-beta.10</velopackVersion>
+      <displayVersion>1.26.17 beta 10</displayVersion>
+      <internalBuild>20261214.beta.10</internalBuild>
+      <releaseTag>v1.26.17-beta.10-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.10-Release/AutoJMS-Installer-1.26.17-beta.10.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.10-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
+**SHOT – XỬ LÝ ĐƠN**
+-- Thẻ &quot;Thông tin người gửi&quot; hiện thêm địa chỉ người gửi; đơn đã có trên Shot cũng được bổ sung khi máy Leader đồng bộ.
+-- Tra đơn mới chưa có trên Shot hiện đủ địa chỉ, cân nặng, giá trị hàng, tên người gửi và mã đoạn ngay lần đầu.
+-- Tên, địa chỉ bị JMS che (***) được mở bằng tra cứu tích hợp của JMS.
+
+**SỐ ĐIỆN THOẠI**
+-- Trả số điện thoại cho Shot dưới 1 giây; một lần tra lấy cả số người nhận và người gửi, ít tốn lượt tra ngược bị giới hạn mỗi ngày.
+-- Đơn thuộc bưu cục khác báo ngay, không thử lại.
+
+**DATAHUB / TABDASH**
+-- Các máy trong bưu cục hiện cùng một dữ liệu tabDash; trạng thái đơn tồn kho tự cập nhật khi mở FullStack, không cần bấm Đồng bộ.
+-- Tự điền thông tin cho các dòng &quot;Không xác định&quot; từ DataHub.
+
 **ĐỒNG BỘ TRUNG TÂM (DATAHUB)**
 -- Thêm tab &quot;Cấu hình&quot; bên phải thanh menu FullStack: xem trạng thái máy chủ đồng bộ, tài khoản JMS đang phục vụ và danh sách phiên đăng nhập JMS của bưu cục.
 -- Tồn kho và hành trình đơn do máy chủ DataHub đồng bộ tập trung; các máy trong bưu cục chỉ nhận dữ liệu, giảm số lần gọi JMS.
