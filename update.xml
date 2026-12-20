@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-14T11:54:35+07:00</updatedAt>
+  <updatedAt>2026-12-20T16:57:14+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -70,16 +70,25 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.10</velopackVersion>
-      <displayVersion>1.26.17 beta 10</displayVersion>
-      <internalBuild>20261214.beta.10</internalBuild>
-      <releaseTag>v1.26.17-beta.10-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.10-Release/AutoJMS-Installer-1.26.17-beta.10.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.10-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.17-beta.11</velopackVersion>
+      <displayVersion>1.26.17 beta 11</displayVersion>
+      <internalBuild>20261220.beta.11</internalBuild>
+      <releaseTag>v1.26.17-beta.11-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.11-Release/AutoJMS-Installer-1.26.17-beta.11.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.11-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
+**MỚI TRONG BETA 11**
+-- tabDash: đơn tồn kho thiếu thông tin được tự gửi cho máy chủ đồng bộ tra bổ sung, không còn đứng mãi ở &quot;Không xác định&quot;; sửa lỗi bỏ sót đơn khi đẩy dữ liệu lên DataHub.
+-- tabDash: đơn mới vào tồn hiện gần như ngay; nút Làm mới hiện &quot;Đang cập nhật&quot; và quay tới khi xong; bấm thẻ con tra lại hành trình đúng các đơn đang liệt kê.
+-- Mã bưu cục lấy theo tài khoản JMS đang đăng nhập, không còn mã mặc định.
+-- Kiểm thiếu không lặp dòng Hàng đến; Giám sát đơn phát gộp bưu tá chỉ có tên vào đúng thẻ có mã nhân viên.
+-- KPI: sửa lỗi sổ KPI quá lớn không đồng bộ được lên DataHub.
+-- Sót làm: nút Theo dõi ca (Tất cả / Ca 1 / Ca 2) kèm thanh tiến độ Shot từng ca.
+-- Chuyển đơn: kiểm tra đơn trước khi chuyển (đã ký, chưa quét phát, đã kiện, không thuộc bưu cục).
+
 **SHOT – XỬ LÝ ĐƠN**
 -- Thay tab &quot;Hành trình&quot; bằng tab &quot;Hình ảnh&quot;: hiện danh sách ảnh theo đúng thao tác quét (Thao tác | Thời gian | Xem ảnh) và trình xem vuốt ngang.
 -- Thẻ &quot;Thông tin người gửi&quot; hiện thêm địa chỉ người gửi; đơn đã có trên Shot cũng được bổ sung khi máy Leader đồng bộ.
