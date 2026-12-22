@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-20T16:57:14+07:00</updatedAt>
+  <updatedAt>2026-12-22T12:17:29+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -72,7 +72,7 @@
     <channel name="beta" enabled="true" prerelease="true">
       <velopackVersion>1.26.17-beta.11</velopackVersion>
       <displayVersion>1.26.17 beta 11</displayVersion>
-      <internalBuild>20261220.beta.11</internalBuild>
+      <internalBuild>20261222.beta.11</internalBuild>
       <releaseTag>v1.26.17-beta.11-Release</releaseTag>
       <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.11-Release/AutoJMS-Installer-1.26.17-beta.11.exe</setupUrl>
       <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.11-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
@@ -81,6 +81,8 @@
       <manualOnly>true</manualOnly>
       <releaseNotes>
 **MỚI TRONG BETA 11**
+-- Tracking: hỗ trợ mã &quot;TR-&quot; (tra thêm mã gốc như đuôi -001); DASH giữ nguyên mã TR- khi chuẩn hoá.
+-- Xuất &quot;Phát - Hoàn&quot;: thêm cột &quot;Bưu cục thao tác&quot; bên phải &quot;Thao tác cuối cùng&quot; ở sheet 854 HOÀN CB và HOÀN PHÁT.
 -- tabDash: đơn tồn kho thiếu thông tin được tự gửi cho máy chủ đồng bộ tra bổ sung, không còn đứng mãi ở &quot;Không xác định&quot;; sửa lỗi bỏ sót đơn khi đẩy dữ liệu lên DataHub.
 -- tabDash: đơn mới vào tồn hiện gần như ngay; nút Làm mới hiện &quot;Đang cập nhật&quot; và quay tới khi xong; bấm thẻ con tra lại hành trình đúng các đơn đang liệt kê.
 -- Mã bưu cục lấy theo tài khoản JMS đang đăng nhập, không còn mã mặc định.
