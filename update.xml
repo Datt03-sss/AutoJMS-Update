@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-23T09:55:04+07:00</updatedAt>
+  <updatedAt>2026-12-24T00:09:16+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -70,16 +70,23 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.12</velopackVersion>
-      <displayVersion>1.26.17 beta 12</displayVersion>
-      <internalBuild>20261223.beta.12</internalBuild>
-      <releaseTag>v1.26.17-beta.12-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.12-Release/AutoJMS-Installer-1.26.17-beta.12.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.12-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.17-beta.13</velopackVersion>
+      <displayVersion>1.26.17 beta 13</displayVersion>
+      <internalBuild>20261224.beta.13</internalBuild>
+      <releaseTag>v1.26.17-beta.13-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.13-Release/AutoJMS-Installer-1.26.17-beta.13.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.13-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
+**MỚI TRONG BETA 13**
+-- Cập nhật: sửa lỗi không cập nhật được lên bản mới sau khi app bị tắt đột ngột hoặc treo.
+-- Máy đang ở beta 11 / beta 12 cập nhật mà vẫn mở lại bản cũ: khởi động lại Windows, mở app rồi cập nhật ngay.
+-- DataHub: máy ULTRA luôn tự kết nối và tự kết nối lại khi mất mạng; không còn giới hạn 3 máy mỗi bưu cục.
+-- Cấu hình &quot;Giám sát đơn quá hạn&quot; và &quot;Cấu hình phát lại&quot; dùng chung cho mọi máy cùng bưu cục.
+-- Mở app lúc DataHub đang mất kết nối: đồng bộ tự bật lại khi có mạng, không cần mở lại app.
+
 **MỚI TRONG BETA 12**
 -- Sót làm: tự làm mới mỗi 20 giây, hiện lý do đơn chưa lên Shot, tự giải mã địa chỉ, sửa được nhiều đơn một lúc; giao diện đồng bộ với tabDash.
 -- tabDash: hàng đợi &quot;Đơn dừng trạm&quot; lấy từ Giám sát dừng hành trình (dừng từ 24 giờ), thêm chip &quot;Chuyển hoàn&quot;.
