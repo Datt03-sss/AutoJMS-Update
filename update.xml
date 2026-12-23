@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-22T12:17:29+07:00</updatedAt>
+  <updatedAt>2026-12-23T09:55:04+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -70,16 +70,23 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.11</velopackVersion>
-      <displayVersion>1.26.17 beta 11</displayVersion>
-      <internalBuild>20261222.beta.11</internalBuild>
-      <releaseTag>v1.26.17-beta.11-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.11-Release/AutoJMS-Installer-1.26.17-beta.11.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.11-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.17-beta.12</velopackVersion>
+      <displayVersion>1.26.17 beta 12</displayVersion>
+      <internalBuild>20261223.beta.12</internalBuild>
+      <releaseTag>v1.26.17-beta.12-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.12-Release/AutoJMS-Installer-1.26.17-beta.12.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.12-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
+**MỚI TRONG BETA 12**
+-- Sót làm: tự làm mới mỗi 20 giây, hiện lý do đơn chưa lên Shot, tự giải mã địa chỉ, sửa được nhiều đơn một lúc; giao diện đồng bộ với tabDash.
+-- tabDash: hàng đợi &quot;Đơn dừng trạm&quot; lấy từ Giám sát dừng hành trình (dừng từ 24 giờ), thêm chip &quot;Chuyển hoàn&quot;.
+-- Plug-in: thêm AutoJMS-Deli (Cài / Cài lại / Gỡ); số định danh chỉ nhận từ 1 đến 9.
+-- tabDKCH: ô hành trình không còn cắt mất dấu tiếng Việt.
+-- DataHub: máy chưa đăng ký được (vừa nâng ULTRA, mạng chập chờn lúc mở app) tự đăng ký lại và hiện lý do thiếu DataHub.
+
 **MỚI TRONG BETA 11**
 -- Tracking: hỗ trợ mã &quot;TR-&quot; (tra thêm mã gốc như đuôi -001); DASH giữ nguyên mã TR- khi chuẩn hoá.
 -- Xuất &quot;Phát - Hoàn&quot;: thêm cột &quot;Bưu cục thao tác&quot; bên phải &quot;Thao tác cuối cùng&quot; ở sheet 854 HOÀN CB và HOÀN PHÁT.
