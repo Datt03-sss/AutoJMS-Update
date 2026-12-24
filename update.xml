@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-24T00:09:16+07:00</updatedAt>
+  <updatedAt>2026-12-24T09:58:27+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -70,16 +70,20 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.13</velopackVersion>
-      <displayVersion>1.26.17 beta 13</displayVersion>
-      <internalBuild>20261224.beta.13</internalBuild>
-      <releaseTag>v1.26.17-beta.13-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.13-Release/AutoJMS-Installer-1.26.17-beta.13.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.13-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.17-beta.14</velopackVersion>
+      <displayVersion>1.26.17 beta 14</displayVersion>
+      <internalBuild>20261224.beta.14</internalBuild>
+      <releaseTag>v1.26.17-beta.14-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.14-Release/AutoJMS-Installer-1.26.17-beta.14.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.14-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
+**MỚI TRONG BETA 14**
+-- Sót làm sót lốn: mọi máy ULTRA đều bấm được Đẩy Ca 2 ngay, Đẩy đơn sót, Thêm đơn, Nhập, Sửa / Xóa; không còn báo &quot;Máy này không giữ quyền đồng bộ&quot;.
+-- Đồng bộ: máy nào đồng bộ xong tồn kho cũng cập nhật được danh sách chung cho cả bưu cục. Đồng bộ tự động vẫn chỉ chạy trên một máy để tiết kiệm lượt truy vấn JMS.
+
 **MỚI TRONG BETA 13**
 -- Cập nhật: sửa lỗi không cập nhật được lên bản mới sau khi app bị tắt đột ngột hoặc treo.
 -- Máy đang ở beta 11 / beta 12 cập nhật mà vẫn mở lại bản cũ: khởi động lại Windows, mở app rồi cập nhật ngay.
