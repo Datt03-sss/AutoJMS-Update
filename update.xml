@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-28T12:26:45+07:00</updatedAt>
+  <updatedAt>2026-12-28T16:04:41+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
-    <channel name="stable" enabled="true" prerelease="false">
+<channel name="stable" enabled="true" prerelease="false">
       <velopackVersion>1.26.18</velopackVersion>
       <displayVersion>1.26.18</displayVersion>
       <internalBuild>20261228.1</internalBuild>
@@ -18,12 +18,12 @@
 -- Tồn kho và hành trình đơn do máy chủ đồng bộ tập trung; mọi máy cùng bưu cục thấy chung một dữ liệu, trạng thái đơn tự cập nhật, không cần bấm Đồng bộ.
 -- Mọi máy ULTRA đều đủ quyền đồng bộ và dùng Shot, Sót làm, tự đăng nhập JMS; máy Leader chỉ còn riêng việc gửi Báo cáo.
 -- Máy tự kết nối lại khi mất mạng; không còn giới hạn số máy mỗi bưu cục.
--- Ghi chú đơn, dấu &quot;Đã xử lý&quot;, cấu hình phát lại và cấu hình giám sát đơn quá hạn dùng chung cho mọi máy cùng bưu cục.
+-- Ghi chú đơn, dấu "Đã xử lý", cấu hình phát lại và cấu hình giám sát đơn quá hạn dùng chung cho mọi máy cùng bưu cục.
 -- Mã bưu cục lấy theo tài khoản JMS đang đăng nhập.
 **DASHBOARD**
--- Thêm nhóm **&quot;Đơn dừng trạm&quot;** (chưa đến, tại trạm, sau gửi), thẻ **&quot;Đơn -001&quot;** và nhóm **&quot;Hàng tiêu hủy&quot;** để theo dõi, xoá thủ công.
--- Nhóm **&quot;Phát lại&quot;** chỉ còn hôm nay và ngày mai; thêm nhóm &quot;Đánh dấu&quot; (Gắn sao / Theo dõi) và &quot;Hoàn không người nhận&quot;.
--- Đơn mới vào tồn hiện gần như ngay; đơn &quot;Không xác định&quot; được tự bổ sung thông tin; nút làm mới quay tới khi cập nhật xong.
+-- Thêm nhóm **"Đơn dừng trạm"** (chưa đến, tại trạm, sau gửi), thẻ **"Đơn -001"** và nhóm **"Hàng tiêu hủy"** để theo dõi, xoá thủ công.
+-- Nhóm **"Phát lại"** chỉ còn hôm nay và ngày mai; thêm nhóm "Đánh dấu" (Gắn sao / Theo dõi) và "Hoàn không người nhận".
+-- Đơn mới vào tồn hiện gần như ngay; đơn "Không xác định" được tự bổ sung thông tin; nút làm mới quay tới khi cập nhật xong.
 -- Sửa ngày tồn, giờ quét, bưu cục, nhân viên hiển thị sai và nhiều lỗi ở từng thẻ.
 -- Đăng ký kiện vấn đề gửi kèm được ảnh và video.
 **CHUYỂN HOÀN (ĐKCH)**
@@ -32,14 +32,14 @@
 -- Đọc mã mới từ USheet liên tục và đăng ký ngay.
 **TRA HÀNH TRÌNH**
 -- Mã sai, mã trùng và mã -001 của đơn đầu 85/86 được loại ngay khi tra; mã không có trên JMS không còn nằm trong bảng.
--- Tra được mã &quot;TR-&quot;; file xuất **Phát hoàn** thêm cột &quot;Bưu cục thao tác&quot;.
+-- Tra được mã "TR-"; file xuất **Phát hoàn** thêm cột "Bưu cục thao tác".
 **IN ĐƠN**
 -- **In Reverse**: lọc theo số điện thoại, tìm nhân viên theo mã hoặc tên không dấu, ẩn đơn JMS không cho xem trước bản in.
 -- **In Chuyển Hoàn**: thêm nút Đổi BC chuyển hoàn và Đặt cỡ tem xe.
 -- Sửa các trường hợp in thiếu tem và chọn sai đơn.
 **SÓT LÀM SÓT LỐN / GIÁM SÁT ĐƠN PHÁT**
--- Tab **&quot;Sót làm&quot;** đồng bộ hai chiều với Shot, chia Ca 1 / Ca 2, có tiến độ điền và tự gửi đơn đã điền sang AutoJMS-Deli theo giờ chốt ca.
--- Tab **&quot;Giám sát đơn phát&quot;** theo dõi đơn từng bưu tá, lịch sử chuyển bưu tá và cảnh báo đơn quá hạn.
+-- Tab **"Sót làm"** đồng bộ hai chiều với Shot, chia Ca 1 / Ca 2, có tiến độ điền và tự gửi đơn đã điền sang AutoJMS-Deli theo giờ chốt ca.
+-- Tab **"Giám sát đơn phát"** theo dõi đơn từng bưu tá, lịch sử chuyển bưu tá và cảnh báo đơn quá hạn.
 **BÁO CÁO TỰ ĐỘNG (LARK)**
 -- Đọc được file ký nhận mẫu mới của JMS; không liệt kê nhân viên của bưu cục khác.
 -- Mỗi nhóm chat nhận đủ báo cáo của mình, không bị bỏ qua vì nhóm khác đã nhận.
@@ -48,87 +48,27 @@
 -- Thông báo lỗi toàn app dễ hiểu hơn, bỏ từ kỹ thuật; chức năng chỉ dành cho ULTRA không còn hiện trên máy BASE.
       </releaseNotes>
     </channel>
-<channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.17-beta.14</velopackVersion>
-      <displayVersion>1.26.17 beta 14</displayVersion>
-      <internalBuild>20261224.beta.14</internalBuild>
-      <releaseTag>v1.26.17-beta.14-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.14-Release/AutoJMS-Installer-1.26.17-beta.14.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.17-beta.14-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+    <channel name="beta" enabled="true" prerelease="true">
+      <velopackVersion>1.26.19-beta.1</velopackVersion>
+      <displayVersion>1.26.19 beta 1</displayVersion>
+      <internalBuild>20261228.beta.1</internalBuild>
+      <releaseTag>v1.26.19-beta.1-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.1-Release/AutoJMS-Installer-1.26.19-beta.1.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.1-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
-**MỚI TRONG BETA 14**
--- Sót làm sót lốn: mọi máy ULTRA đều bấm được Đẩy Ca 2 ngay, Đẩy đơn sót, Thêm đơn, Nhập, Sửa / Xóa; không còn báo "Máy này không giữ quyền đồng bộ".
--- Đồng bộ: máy nào đồng bộ xong tồn kho cũng cập nhật được danh sách chung cho cả bưu cục. Đồng bộ tự động vẫn chỉ chạy trên một máy để tiết kiệm lượt truy vấn JMS.
+**CHUYỂN HOÀN (ĐKCH)**
+-- Không bỏ qua đơn khi không lấy được hoặc chưa có dữ liệu hành trình; tiếp tục gửi đăng ký trực tiếp lên JMS.
+-- Nhận diện lỗi nghiệp vụ &quot;Chỉ cho phép đăng ký CH lần 2 đối với đơn phát lại và chưa xác nhận CH&quot; để kết thúc ngay, không kiểm tra lại lần 2.
+-- Panel **&quot;Đang thực hiện&quot;** không còn giữ lại các đơn không đăng ký được.
+**IN ĐƠN**
+-- **In lại đơn**: khắc phục lỗi không lấy được bản in lại khi sắp xếp hoặc ghép tệp PDF từ JMS.
+-- **In Reverse**: tự động đưa các đơn có thể in lên trên đầu danh sách, tránh trang trống giữa các trang khi có nhiều đơn bị JMS cấm in.
+**GIAO DIỆN**
+-- Trả nhãn trạng thái mạng về **&quot;Online&quot;**.
 
-**MỚI TRONG BETA 13**
--- Cập nhật: sửa lỗi không cập nhật được lên bản mới sau khi app bị tắt đột ngột hoặc treo.
--- Máy đang ở beta 11 / beta 12 cập nhật mà vẫn mở lại bản cũ: khởi động lại Windows, mở app rồi cập nhật ngay.
--- DataHub: máy ULTRA luôn tự kết nối và tự kết nối lại khi mất mạng; không còn giới hạn 3 máy mỗi bưu cục.
--- Cấu hình "Giám sát đơn quá hạn" và "Cấu hình phát lại" dùng chung cho mọi máy cùng bưu cục.
--- Mở app lúc DataHub đang mất kết nối: đồng bộ tự bật lại khi có mạng, không cần mở lại app.
-
-**MỚI TRONG BETA 12**
--- Sót làm: tự làm mới mỗi 20 giây, hiện lý do đơn chưa lên Shot, tự giải mã địa chỉ, sửa được nhiều đơn một lúc; giao diện đồng bộ với tabDash.
--- tabDash: hàng đợi "Đơn dừng trạm" lấy từ Giám sát dừng hành trình (dừng từ 24 giờ), thêm chip "Chuyển hoàn".
--- Plug-in: thêm AutoJMS-Deli (Cài / Cài lại / Gỡ); số định danh chỉ nhận từ 1 đến 9.
--- tabDKCH: ô hành trình không còn cắt mất dấu tiếng Việt.
--- DataHub: máy chưa đăng ký được (vừa nâng ULTRA, mạng chập chờn lúc mở app) tự đăng ký lại và hiện lý do thiếu DataHub.
-
-**MỚI TRONG BETA 11**
--- Tracking: hỗ trợ mã "TR-" (tra thêm mã gốc như đuôi -001); DASH giữ nguyên mã TR- khi chuẩn hoá.
--- Xuất "Phát - Hoàn": thêm cột "Bưu cục thao tác" bên phải "Thao tác cuối cùng" ở sheet 854 HOÀN CB và HOÀN PHÁT.
--- tabDash: đơn tồn kho thiếu thông tin được tự gửi cho máy chủ đồng bộ tra bổ sung, không còn đứng mãi ở "Không xác định"; sửa lỗi bỏ sót đơn khi đẩy dữ liệu lên DataHub.
--- tabDash: đơn mới vào tồn hiện gần như ngay; nút Làm mới hiện "Đang cập nhật" và quay tới khi xong; bấm thẻ con tra lại hành trình đúng các đơn đang liệt kê.
--- Mã bưu cục lấy theo tài khoản JMS đang đăng nhập, không còn mã mặc định.
--- Kiểm thiếu không lặp dòng Hàng đến; Giám sát đơn phát gộp bưu tá chỉ có tên vào đúng thẻ có mã nhân viên.
--- KPI: sửa lỗi sổ KPI quá lớn không đồng bộ được lên DataHub.
--- Sót làm: nút Theo dõi ca (Tất cả / Ca 1 / Ca 2) kèm thanh tiến độ Shot từng ca.
--- Chuyển đơn: kiểm tra đơn trước khi chuyển (đã ký, chưa quét phát, đã kiện, không thuộc bưu cục).
-
-**SHOT – XỬ LÝ ĐƠN**
--- Thay tab "Hành trình" bằng tab "Hình ảnh": hiện danh sách ảnh theo đúng thao tác quét (Thao tác | Thời gian | Xem ảnh) và trình xem vuốt ngang.
--- Thẻ "Thông tin người gửi" hiện thêm địa chỉ người gửi; đơn đã có trên Shot cũng được bổ sung khi máy Leader đồng bộ.
--- Tra đơn mới chưa có trên Shot hiện đủ địa chỉ, cân nặng, giá trị hàng, tên người gửi và mã đoạn ngay lần đầu.
--- Tên, địa chỉ bị JMS che (***) được mở bằng tra cứu tích hợp của JMS.
-
-**SỐ ĐIỆN THOẠI**
--- Trả số điện thoại cho Shot dưới 1 giây; một lần tra lấy cả số người nhận và người gửi, ít tốn lượt tra ngược bị giới hạn mỗi ngày.
--- Đơn thuộc bưu cục khác báo ngay, không thử lại.
-
-**DATAHUB / TABDASH**
--- Các máy trong bưu cục hiện cùng một dữ liệu tabDash; trạng thái đơn tồn kho tự cập nhật khi mở FullStack, không cần bấm Đồng bộ.
--- Tự điền thông tin cho các dòng "Không xác định" từ DataHub.
-
-**ĐỒNG BỘ TRUNG TÂM (DATAHUB)**
--- Thêm tab "Cấu hình" bên phải thanh menu FullStack: xem trạng thái máy chủ đồng bộ, tài khoản JMS đang phục vụ và danh sách phiên đăng nhập JMS của bưu cục.
--- Tồn kho và hành trình đơn do máy chủ DataHub đồng bộ tập trung; các máy trong bưu cục chỉ nhận dữ liệu, giảm số lần gọi JMS.
--- Máy đăng nhập JMS tự gửi phiên lên máy chủ; phiên hết hạn được loại ngay, máy chủ tạm dừng khi bưu cục không còn phiên hợp lệ.
--- Chuyển quyền Leader giữa các máy gọn hơn, máy cũ tự nhả quyền.
-
-**SỐ ĐIỆN THOẠI**
--- Tra số điện thoại ưu tiên tra thẳng theo mã đơn và lưu kết quả lên DataHub.
-
-**SHOT**
--- Thông báo tra đơn trên Shot dễ hiểu hơn, bỏ các từ kỹ thuật.
-
-**SHOT – TRA ĐƠN &amp; CẦN XỬ LÝ**
--- Quét camera hoặc nhập mã ở Trang chủ sẽ tự tra DataHub trước, thiếu thì yêu cầu AutoJMS lấy thẳng chi tiết từ JMS để mở xử lý ngay.
--- Bổ sung từ chối lấy số điện thoại khung giờ đêm 22h - 06h theo đúng quy định JMS.
--- Đồng bộ đơn tồn &gt;= 4 ngày đang phát hàng sang mục "Cần xử lý" (lọc theo ngày tồn, tự ẩn khi đã ký nhận hoặc gửi kiện đi trạm sau).
-
-**GIÁM SÁT ĐƠN PHÁT**
--- Thêm tab "Giám sát đơn phát" theo dõi đơn trên app từng bưu tá, lịch sử chuyển bưu tá theo thời gian và cảnh báo đơn quá hạn (mặc định 4N).
-
-**SÓT LÀM SÓT LỐN / TIẾN ĐỘ ĐIỀN**
--- Đồng bộ realtime 2 chiều với Shot, hỗ trợ thêm/sửa/xóa đơn, import Excel và dán dữ liệu trực tiếp.
--- Cấu hình giờ mở ca cố định (07:00, 12:00), tách ca 2 (đến &gt;10h), nút Mở khóa Nhận/Gán và bảng Tiến độ điền kiểu sheet.
-
-**DASHBOARD &amp; BẢN QUYỀN**
--- Bộ lọc nhóm "Đánh dấu" (Star / Theo dõi), nhóm "Hoàn không người nhận", lọc nhiều điều kiện gồm ID Shop và đồng bộ danh sách panel trái theo bộ lọc.
--- Sửa dứt điểm lỗi gõ DASH không mở được và đồng bộ token DataHub khi tái xác thực.
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
     </channel>
