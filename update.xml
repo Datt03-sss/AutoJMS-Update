@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-29T19:31:12+07:00</updatedAt>
+  <updatedAt>2026-12-30T00:36:11+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -49,25 +49,26 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.19-beta.4</velopackVersion>
-      <displayVersion>1.26.19 beta 4</displayVersion>
-      <internalBuild>20261229.beta.4</internalBuild>
-      <releaseTag>v1.26.19-beta.4-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.4-Release/AutoJMS-Installer-1.26.19-beta.4.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.4-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.19-beta.5</velopackVersion>
+      <displayVersion>1.26.19 beta 5</displayVersion>
+      <internalBuild>20261230.beta.5</internalBuild>
+      <releaseTag>v1.26.19-beta.5-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.5-Release/AutoJMS-Installer-1.26.19-beta.5.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.5-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
 **CHUYỂN HOÀN (ĐKCH)**
--- Chuẩn hoá logic đăng ký chuyển hoàn theo hành trình vận chuyển và trạng thái cuối: bổ sung chặn theo quy tắc (Đang chuyển hoàn, Ký nhận, Đơn chuyển tiếp, Đơn mới tới chưa Quét phát, Chưa quét kiện vấn đề), xử lý đúng ca phát lại / ĐKCH lần 2 và chặn đơn đã xác nhận / ký chuyển hoàn.
--- Bắt phản hồi lưu API (`Save`) hai lớp (hook mạng + quét thông báo DOM) với tốc độ cao để xác định chính xác kết quả thành công hay nguyên nhân từ chối và hiển thị thông báo tương ứng.
--- Giới hạn đơn lỗi/từ chối tạm thời khi ĐKCH chỉ thử lại tối đa 1 lần rồi tự xoá khỏi hàng đợi và bảng &quot;Đang thực hiện&quot;, không giữ lại để thử lại liên tục.
-**IN ĐƠN (In Reverse)**
--- Bổ sung danh sách nhân viên lấy hàng từ Quản lý vận đơn gửi (`basicdata/sysStaff/select`) gộp cùng danh sách mã đoạn 3 để không bỏ sót nhân viên chưa có mã đoạn.
-**GIAO DIỆN**
--- Loại bỏ tình trạng giật, nhấp nháy ở panel DKCH Newbill (thẻ kết quả, tiến trình, hành trình) khi chuyển giữa các đơn nhờ giữ ổn định chiều cao pha chờ, double-buffer nền đục, cache font/kích thước đo chữ, tách cập nhật thanh cuộn khỏi `OnPaint` và gom bố cục.
--- Tại `tabAbout`, hộp thoại quản lý plug-in hiển thị thống nhất nút **&quot;Cài&quot;** đối với tất cả plug-in chưa cài.
+-- Thực hiện thử lại ngay lập tức khi đủ điều kiện chuyển mode, bỏ thông báo và thời gian chờ &quot;Ứng dụng sẽ thử lại...&quot;.
+-- Bổ sung kiểm tra điều kiện sau &quot;Giao lại hàng&quot;: bắt buộc phải có đủ &quot;Quét phát hàng&quot; và &quot;Kiện vấn đề&quot; sau lần quét phát gần nhất (`blocked-missing-dispatch-after-redeliver`).
+-- Với đơn đã ghi nhận Đăng ký chuyển hoàn: giữ nguyên ở mode DKCH2 (không tự đổi về DKCH1), và nếu đang ở DKCH1 sẽ thử DKCH2 một lần.
+
+**IN ĐƠN**
+-- Đổi tên **&quot;In Reverse&quot;** thành **&quot;In Đơn Gửi&quot;**; tăng kích thước chữ **&quot;Tự in&quot;** và căn chỉnh sát toggle.
+-- Gộp nút đặt khổ giấy thành **&quot;Set cỡ giấy&quot;** với 2 nút chọn nhanh (**Cỡ in hoàn** 96% / 0°, **Cỡ in tem xe** 96% / 90°) và tùy chọn tỉ lệ, chiều giấy 0° / 90° / 180° / 270°.
+-- Nâng cấp nút **&quot;Xóa lệnh in treo&quot;** để dọn triệt để các lệnh đang in, chưa in và bị treo.
+-- Chuyển bước lọc đơn không thể in ra trước khi hiển thị danh sách trong **&quot;In Đơn Gửi&quot;** (chỉ hiển thị các đơn in được, không khóa thao tác khi lọc); gỡ giới hạn 1000 đơn để quét đủ danh sách và đặt `PageSize = 50`.
 
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
