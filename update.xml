@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-28T19:36:48+07:00</updatedAt>
+  <updatedAt>2026-12-29T10:57:20+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -49,18 +49,21 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.19-beta.3</velopackVersion>
-      <displayVersion>1.26.19 beta 3</displayVersion>
-      <internalBuild>20261228.beta.3</internalBuild>
-      <releaseTag>v1.26.19-beta.3-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.3-Release/AutoJMS-Installer-1.26.19-beta.3.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.3-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.19-beta.4</velopackVersion>
+      <displayVersion>1.26.19 beta 4</displayVersion>
+      <internalBuild>20261229.beta.4</internalBuild>
+      <releaseTag>v1.26.19-beta.4-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.4-Release/AutoJMS-Installer-1.26.19-beta.4.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.4-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
-**IN ĐƠN**
--- **In lại đơn**: khôi phục luồng lấy và xem trước bản in lại ổn định như các bản trước 1.26.18, đồng thời giữ bảo vệ phiên WebView2, URL, timeout và ghép PDF.
+**CHUYỂN HOÀN (ĐKCH)**
+-- Chuẩn hoá logic đăng ký chuyển hoàn theo hành trình vận chuyển và trạng thái cuối: bổ sung chặn theo quy tắc (Đang chuyển hoàn, Ký nhận, Đơn chuyển tiếp, Đơn mới tới chưa Quét phát, Chưa quét kiện vấn đề), xử lý đúng ca phát lại / ĐKCH lần 2 và chặn đơn đã xác nhận / ký chuyển hoàn.
+-- Bắt phản hồi lưu API (`Save`) hai lớp (hook mạng + quét thông báo DOM) với tốc độ cao để xác định chính xác kết quả thành công hay nguyên nhân từ chối và hiển thị thông báo tương ứng.
+**GIAO DIỆN**
+-- Loại bỏ tình trạng giật, nhấp nháy ở panel DKCH Newbill (thẻ kết quả, tiến trình, hành trình) khi chuyển giữa các đơn nhờ giữ ổn định chiều cao pha chờ, double-buffer nền đục, cache font/kích thước đo chữ, tách cập nhật thanh cuộn khỏi `OnPaint` và gom bố cục.
 
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
