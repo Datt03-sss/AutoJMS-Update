@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-29T14:47:03+07:00</updatedAt>
+  <updatedAt>2026-12-29T19:31:12+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -62,6 +62,7 @@
 **CHUYỂN HOÀN (ĐKCH)**
 -- Chuẩn hoá logic đăng ký chuyển hoàn theo hành trình vận chuyển và trạng thái cuối: bổ sung chặn theo quy tắc (Đang chuyển hoàn, Ký nhận, Đơn chuyển tiếp, Đơn mới tới chưa Quét phát, Chưa quét kiện vấn đề), xử lý đúng ca phát lại / ĐKCH lần 2 và chặn đơn đã xác nhận / ký chuyển hoàn.
 -- Bắt phản hồi lưu API (`Save`) hai lớp (hook mạng + quét thông báo DOM) với tốc độ cao để xác định chính xác kết quả thành công hay nguyên nhân từ chối và hiển thị thông báo tương ứng.
+-- Giới hạn đơn lỗi/từ chối tạm thời khi ĐKCH chỉ thử lại tối đa 1 lần rồi tự xoá khỏi hàng đợi và bảng &quot;Đang thực hiện&quot;, không giữ lại để thử lại liên tục.
 **IN ĐƠN (In Reverse)**
 -- Bổ sung danh sách nhân viên lấy hàng từ Quản lý vận đơn gửi (`basicdata/sysStaff/select`) gộp cùng danh sách mã đoạn 3 để không bỏ sót nhân viên chưa có mã đoạn.
 **GIAO DIỆN**
