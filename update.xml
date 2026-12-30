@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-30T11:18:19+07:00</updatedAt>
+  <updatedAt>2026-12-30T14:02:39+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -49,30 +49,19 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.19-beta.5</velopackVersion>
-      <displayVersion>1.26.19 beta 5</displayVersion>
-      <internalBuild>20261230.beta.5</internalBuild>
-      <releaseTag>v1.26.19-beta.5-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.5-Release/AutoJMS-Installer-1.26.19-beta.5.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.5-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.19-beta.6</velopackVersion>
+      <displayVersion>1.26.19 beta 6</displayVersion>
+      <internalBuild>20261230.beta.6</internalBuild>
+      <releaseTag>v1.26.19-beta.6-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.6-Release/AutoJMS-Installer-1.26.19-beta.6.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.6-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
-**CHUYỂN HOÀN (ĐKCH)**
--- Thực hiện thử lại ngay lập tức khi đủ điều kiện chuyển mode, bỏ thông báo và thời gian chờ &quot;Ứng dụng sẽ thử lại...&quot;.
--- Bổ sung kiểm tra điều kiện sau &quot;Giao lại hàng&quot;: bắt buộc phải có đủ &quot;Quét phát hàng&quot; và &quot;Kiện vấn đề&quot; sau lần quét phát gần nhất (`blocked-missing-dispatch-after-redeliver`).
--- Với đơn đã ghi nhận Đăng ký chuyển hoàn: giữ nguyên ở mode DKCH2 (không tự đổi về DKCH1), và nếu đang ở DKCH1 sẽ thử DKCH2 một lần.
-
 **IN ĐƠN**
--- Đổi tên **&quot;In Reverse&quot;** thành **&quot;In Đơn Gửi&quot;**; tăng kích thước chữ **&quot;Tự in&quot;** và căn chỉnh sát toggle.
--- Gộp nút đặt khổ giấy thành **&quot;Set cỡ giấy&quot;** với 2 nút chọn nhanh (**Cỡ in hoàn** 96% / 0°, **Cỡ in tem xe** 96% / 90°) và tùy chọn tỉ lệ, chiều giấy 0° / 90° / 180° / 270°.
--- Nâng cấp nút **&quot;Xóa lệnh in treo&quot;** để dọn triệt để các lệnh đang in, chưa in và bị treo.
--- Chuyển bước lọc đơn không thể in ra trước khi hiển thị danh sách trong **&quot;In Đơn Gửi&quot;** (chỉ hiển thị các đơn in được, không khóa thao tác khi lọc); gỡ giới hạn 1000 đơn để quét đủ danh sách và đặt `PageSize = 50`.
-
-**VẬN HÀNH (tabDash)**
--- Tạo thẻ **&quot;Tổ đội lọt khe&quot;** tại cấp 1 queue **&quot;Phát hàng&quot;** (mặc định sắp xếp thời gian tồn Z–A): quét `arr_miss` 30 ngày trước hôm nay kết hợp tồn kho và lưu qua ngày, chỉ giữ đơn đã `&quot;Xuống hàng...&quot;`/`&quot;Gỡ bao&quot;` tại trạm trước hôm nay chưa `&quot;Quét phát hàng&quot;`, loại đơn `&quot;Phát lại&quot;`, `&quot;Kết thúc&quot;`, `&quot;Hủy đơn&quot;`, `&quot;Bàn giao đơn hủy&quot;`, `&quot;Ký nhận chuyển hoàn&quot;`.
--- Tự động bỏ khỏi **Nhóm Theo dõi** (giữ nguyên nhóm **&quot;Hàng tiêu hủy&quot;**) các đơn phát sinh thao tác `&quot;Ký nhận chuyển hoàn&quot;` hoặc `&quot;Kết thúc&quot;` trong hành trình.
+-- Cho phép tài khoản tier **BASE** chỉnh sửa thông tin đơn (Người nhận, Mã tuyến, Ghi chú) tại tab **In lại đơn**.
+-- Ẩn ô **&quot;Sửa dòng đếm lần in&quot;** khỏi giao diện tab **In lại đơn** đối với tier **BASE**.
 
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
