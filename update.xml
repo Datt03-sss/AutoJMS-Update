@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-30T00:36:11+07:00</updatedAt>
+  <updatedAt>2026-12-30T11:18:19+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -69,6 +69,10 @@
 -- Gộp nút đặt khổ giấy thành **&quot;Set cỡ giấy&quot;** với 2 nút chọn nhanh (**Cỡ in hoàn** 96% / 0°, **Cỡ in tem xe** 96% / 90°) và tùy chọn tỉ lệ, chiều giấy 0° / 90° / 180° / 270°.
 -- Nâng cấp nút **&quot;Xóa lệnh in treo&quot;** để dọn triệt để các lệnh đang in, chưa in và bị treo.
 -- Chuyển bước lọc đơn không thể in ra trước khi hiển thị danh sách trong **&quot;In Đơn Gửi&quot;** (chỉ hiển thị các đơn in được, không khóa thao tác khi lọc); gỡ giới hạn 1000 đơn để quét đủ danh sách và đặt `PageSize = 50`.
+
+**VẬN HÀNH (tabDash)**
+-- Tạo thẻ **&quot;Tổ đội lọt khe&quot;** tại cấp 1 queue **&quot;Phát hàng&quot;** (mặc định sắp xếp thời gian tồn Z–A): quét `arr_miss` 30 ngày trước hôm nay kết hợp tồn kho và lưu qua ngày, chỉ giữ đơn đã `&quot;Xuống hàng...&quot;`/`&quot;Gỡ bao&quot;` tại trạm trước hôm nay chưa `&quot;Quét phát hàng&quot;`, loại đơn `&quot;Phát lại&quot;`, `&quot;Kết thúc&quot;`, `&quot;Hủy đơn&quot;`, `&quot;Bàn giao đơn hủy&quot;`, `&quot;Ký nhận chuyển hoàn&quot;`.
+-- Tự động bỏ khỏi **Nhóm Theo dõi** (giữ nguyên nhóm **&quot;Hàng tiêu hủy&quot;**) các đơn phát sinh thao tác `&quot;Ký nhận chuyển hoàn&quot;` hoặc `&quot;Kết thúc&quot;` trong hành trình.
 
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
