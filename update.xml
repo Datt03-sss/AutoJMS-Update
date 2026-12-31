@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-30T14:02:39+07:00</updatedAt>
+  <updatedAt>2026-12-31T15:01:45+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -49,19 +49,22 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.19-beta.6</velopackVersion>
-      <displayVersion>1.26.19 beta 6</displayVersion>
-      <internalBuild>20261230.beta.6</internalBuild>
-      <releaseTag>v1.26.19-beta.6-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.6-Release/AutoJMS-Installer-1.26.19-beta.6.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.6-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.19-beta.7</velopackVersion>
+      <displayVersion>1.26.19 beta 7</displayVersion>
+      <internalBuild>20261231.beta.7</internalBuild>
+      <releaseTag>v1.26.19-beta.7-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.7-Release/AutoJMS-Installer-1.26.19-beta.7.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.7-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
 **IN ĐƠN**
--- Cho phép tài khoản tier **BASE** chỉnh sửa thông tin đơn (Người nhận, Mã tuyến, Ghi chú) tại tab **In lại đơn**.
--- Ẩn ô **&quot;Sửa dòng đếm lần in&quot;** khỏi giao diện tab **In lại đơn** đối với tier **BASE**.
+-- Khắc phục lỗi xuống dòng trong ô nhập mã vận đơn và hỗ trợ `Shift + Enter` xuống dòng trên tất cả các tab con (**In chuyển hoàn**, **In chuyển tiếp**, **In lại đơn**, **In Đơn Gửi**).
+
+**VẬN HÀNH (tabDash)**
+-- Bổ sung cột **&quot;Nguyên nhân&quot;** (`remark1`) tại thẻ **Kiện vấn đề** (hỗ trợ lọc và tìm kiếm theo nguyên nhân).
+-- Bổ sung lấy thêm đơn **&quot;Chuyển hoàn&quot;** và **&quot;-001&quot;** đang dừng hành trình (`&gt;= 24h`) tại thẻ **Đơn dừng trạm** từ nguồn `opt_part_sign_detail` (30 ngày) và `opt_reback_query_detail_d` (`n - 1` trở về trước), tự động loại đơn đã ký nhận / kết thúc / hủy và khử trùng lặp.
 
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
