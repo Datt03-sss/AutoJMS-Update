@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AutoJMSUpdateManifest schemaVersion="2">
-  <updatedAt>2026-12-31T15:01:45+07:00</updatedAt>
+  <updatedAt>2027-01-01T23:44:11+07:00</updatedAt>
   <githubRepo>https://github.com/Datt03-sss/AutoJMS-Update</githubRepo>
   <channels>
 <channel name="stable" enabled="true" prerelease="false">
@@ -49,22 +49,38 @@
       </releaseNotes>
     </channel>
     <channel name="beta" enabled="true" prerelease="true">
-      <velopackVersion>1.26.19-beta.7</velopackVersion>
-      <displayVersion>1.26.19 beta 7</displayVersion>
-      <internalBuild>20261231.beta.7</internalBuild>
-      <releaseTag>v1.26.19-beta.7-Release</releaseTag>
-      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.7-Release/AutoJMS-Installer-1.26.19-beta.7.exe</setupUrl>
-      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.7-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
+      <velopackVersion>1.26.19-beta.8</velopackVersion>
+      <displayVersion>1.26.19 beta 8</displayVersion>
+      <internalBuild>20270101.beta.8</internalBuild>
+      <releaseTag>v1.26.19-beta.8-Release</releaseTag>
+      <setupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.8-Release/AutoJMS-Installer-1.26.19-beta.8.exe</setupUrl>
+      <velopackSetupUrl>https://github.com/Datt03-sss/AutoJMS-Update/releases/download/v1.26.19-beta.8-Release/AutoJMS-win-Setup.exe</velopackSetupUrl>
       <releaseNotesUrl></releaseNotesUrl>
       <mandatory>false</mandatory>
       <manualOnly>true</manualOnly>
       <releaseNotes>
+**ĐKCH (Đăng ký chuyển hoàn)**
+-- Đơn đã đăng ký chuyển hoàn rồi thì chỉ hiện đúng một câu: **&quot;Đơn đã đăng ký chuyển hoàn&quot;**; app chỉ bấm Lưu đúng 1 lần để lấy thông báo, không bấm thêm lần nữa.
+-- Đơn chưa đăng ký lần nào thì đi thẳng **DKCH1** dù đang bấm DKCH2, nên nhanh hơn khoảng 1 giây mỗi mã.
+-- Đăng ký không thành công mà hệ thống không nêu lý do, hoặc không đổi được giữa lần 1 và lần 2, thì chỉ báo **&quot;Đăng ký chuyển hoàn thất bại&quot;**.
+-- Đơn thao tác **&quot;Chuyển đơn&quot;** cũng bị chặn, có câu báo riêng.
+-- Kiện ngoài giờ hành chính báo **&quot;Kiện sau giờ hành chính&quot;**; đã bật thêm trường hợp khiếu nại; các trường hợp cần xem lại thì báo **&quot;Kiểm tra lại hành trình&quot;**.
+-- Đọc đúng kết quả sau khi bấm Lưu, không bấm Lưu thừa, không lấy nhầm trả lời muộn của mã trước cho mã sau; hết phiên đăng nhập thì báo ngay.
+-- Bấm Dừng, đổi nguồn mã hoặc về trang chủ khi đang chạy thì các mã chưa làm được bỏ đi, mở lại app không tự đăng ký lại mã của lượt trước.
+-- Có nhật ký các đơn đăng ký thành công.
+
 **IN ĐƠN**
--- Khắc phục lỗi xuống dòng trong ô nhập mã vận đơn và hỗ trợ `Shift + Enter` xuống dòng trên tất cả các tab con (**In chuyển hoàn**, **In chuyển tiếp**, **In lại đơn**, **In Đơn Gửi**).
+-- In tự động luôn xóa ô mã vận đơn sau mỗi lượt, kể cả mã không in được; lý do vẫn hiện ở dòng thông báo.
+-- In lại nhiều đơn: mỗi nhãn giữ đúng thông tin của đơn đó.
+-- Dọn hàng đợi in chỉ xóa lệnh in của máy in đang chọn.
 
 **VẬN HÀNH (tabDash)**
--- Bổ sung cột **&quot;Nguyên nhân&quot;** (`remark1`) tại thẻ **Kiện vấn đề** (hỗ trợ lọc và tìm kiếm theo nguyên nhân).
--- Bổ sung lấy thêm đơn **&quot;Chuyển hoàn&quot;** và **&quot;-001&quot;** đang dừng hành trình (`&gt;= 24h`) tại thẻ **Đơn dừng trạm** từ nguồn `opt_part_sign_detail` (30 ngày) và `opt_reback_query_detail_d` (`n - 1` trở về trước), tự động loại đơn đã ký nhận / kết thúc / hủy và khử trùng lặp.
+-- **Xuất Excel**: file xuất ra là Excel (.xlsx) với đủ cột hơn: người nhận, số điện thoại, địa chỉ, phường/xã, mã đoạn, người gửi, nội dung hàng hóa, trọng lượng, giá trị hàng, COD, thời gian ĐKCH, thời gian yêu cầu phát lại, số lần in đơn hoàn... Đơn nào còn thiếu thông tin thì app tự tải thêm khi xuất (nếu đang đăng nhập).
+-- **Sót lằm** và **đẩy đơn sang Shot**: không đẩy danh sách rỗng hoặc đọc dở lên Shot; lỗi đẩy đơn không còn bị lượt làm mới tự động xóa mất; tải lại danh sách nhân viên lỗi thì giữ danh sách đang dùng; lưu hoặc nhập nhiều đơn bị đứt giữa chừng thì báo số đã lưu và giữ hộp nhập để gửi tiếp; mã đoạn lạ thì hỏi lại.
+-- **Tổ đội lọt khe**: hệ thống trả thiếu thì báo và quét lại sau 2 phút. **Giám sát**: có trên 320 đơn vẫn tra tiếp tới hết.
+
+**GIAO DIỆN**
+-- Viết lại các thông báo trên màn hình bằng lời phổ thông, bỏ các từ kỹ thuật.
 
 Bản beta, có thể chưa ổn định.
       </releaseNotes>
